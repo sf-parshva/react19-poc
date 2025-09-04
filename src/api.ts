@@ -27,14 +27,14 @@ if (inMemoryTasks.length === 0) {
     },
     {
       id: crypto.randomUUID(),
-      title: 'Design data model',
-      description: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.',
+      title: 'Task 2',
+       description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus nec dui et nisl tristique posuere.',
       status: 'in-progress'
     },
     {
       id: crypto.randomUUID(),
-      title: 'Build TaskBoard UI',
-      description: 'At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium.',
+      title: 'Task 3',
+       description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus nec dui et nisl tristique posuere.',
       status: 'todo'
     },
   ]
