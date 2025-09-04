@@ -17,4 +17,3 @@ export const COLUMNS: BoardColumn[] = [
   { key: 'in-progress', title: 'In Progress' },
   { key: 'done', title: 'Done' },
 ]
-

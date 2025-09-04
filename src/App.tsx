@@ -1,13 +1,28 @@
 import './App.css'
-import TaskBoard from './components/TaskBoard'
+import { Link, Outlet, Route, Routes } from 'react-router-dom'
+import BoardPage from './pages/BoardPage'
+import DemosPage from './pages/DemosPage'
+
+function Layout() {
+  return (
+    <div className="container">
+      <nav style={{ display: 'flex', gap: 12, marginBottom: 24 }}>
+        <Link to="/">Board</Link>
+        <Link to="/demos">Demos</Link>
+      </nav>
+      <Outlet />
+    </div>
+  )
+}
 
 function App() {
   return (
-    <div style={{ padding: 16 }}>
-      <h1>React 19 POC: Task Board</h1>
-      <p>Showcasing Suspense data fetching, optimistic updates, and transitions.</p>
-      <TaskBoard />
-    </div>
+    <Routes>
+      <Route element={<Layout />}> 
+        <Route index element={<BoardPage />} />
+        <Route path="demos" element={<DemosPage />} />
+      </Route>
+    </Routes>
   )
 }
 
